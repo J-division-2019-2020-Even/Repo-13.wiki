@@ -56,6 +56,5 @@ SL.NO|Function
 03|Indication after completion
 04|It should atleast have two storage compartments.
 
-### _Problem definition version 1.3_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft*2ft*2ft dimensions,and its budget should not exceed 4000 Rs.
-The bot should sense the plate to be served . It should serve required quantity of food and signal indication after completion. The bot should atleast have two storage compartments.
+### _Problem definition version 1.3_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft * 2ft * 2ft dimensions,and its budget should not exceed 4000 Rs.The bot should sense the plate to be served . It should serve required quantity of food and signal indication after completion. The bot should atleast have two storage compartments.
 
