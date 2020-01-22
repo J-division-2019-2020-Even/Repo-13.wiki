@@ -18,4 +18,44 @@ Question                     | Answer                  |Objective/Function/Const
                                      
 ## 1.2 Basic survey and requirements
 Observation from surveys           | Requirements
+-----------------------------------|--------------
+1.Cost|The bot should be built within the given budget.
+2.Size|The bot should be built within the mentioned size and it should be portable.
+3.No of food items to be served|It should serve atleast two food items.
+4.Materials used for storage|Materials should be food-grade and non-toxic.
+
+## 1.3 Identifying Client's Objectives
+_Step 1:_Prepare a list of design objectives.
+
+Sl.No|Objectives
+----------------
+1.|Bot should be automatic.
+2.|It should serve semi-fluid food items.
+3.|Bot should be portable.
+4.|Bot should be clean and hygienic.
+
+### _Problem definition version 1.1_ : Design a portable automatic catering bot which is clean and hygienic and is able to serve semi-fluid food items.
+
+## 1.4 Identify constraints
+_Step1_: Prepare a list of design constraints.
+
+Sl.No|Constraints
+-----|------------
+01| Dimensions 2 ft* 2 ft* 2ft.
+02| Budget is 3000-4000 Rs.
+
+### _Problem definition version 1.2_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft*2ft*2ft dimensions,and its budget should not exceed 4000 Rs.
+
+## 1.5 Establish Function
+_Step1_:Preapare a list of design functions.
+
+SL.NO|FUnction
+---|------------
+01|Sense the plate in which the food is to be served
+02|Dispense required quantity of food
+03|Indication after completion
+04|It should atleast have two storage compartments.
+
+### _Problem definition version 1.3_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft*2ft*2ft dimensions,and its budget should not exceed 4000 Rs.
+
 
