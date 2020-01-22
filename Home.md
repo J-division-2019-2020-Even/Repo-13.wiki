@@ -10,7 +10,7 @@ Question                     | Answer                  |Objective/Function/Const
 -----------------------------|-------------------------|------------------------------
 1.Should the bot be fixed or portable?|Bot should be portable|Objective
 2.What is the budget of the bot?|Around 3000-4000 Rs|Constraint
-3.What should be the size of the bot?|Size of the bot is 2ft*2ft*2ft|Constraint
+3.What should be the size of the bot?|Size of the bot is 2 ft * 2 ft * 2 ft|Constraint
 4.Should the machine operate automatically or manually?|It should operate automatically|Objective
 5.Which type of food will the bot serve?|It will serve pickels & chutneys |Function
 6.How will the bot serve the food?|It will sense the bowl or plate|Function
@@ -49,7 +49,7 @@ Sl.No|Constraints
 ## 1.5 Establish Function
 _Step1_:Preapare a list of design functions.
 
-SL.NO|FUnction
+SL.NO|Function
 ---|------------
 01|Sense the plate in which the food is to be served
 02|Serve required quantity of food
