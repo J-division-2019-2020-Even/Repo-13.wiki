@@ -28,7 +28,7 @@ Observation from surveys           | Requirements
 _Step 1:_Prepare a list of design objectives.
 
 Sl.No|Objectives
-----------------
+----|------------
 1.|Bot should be automatic.
 2.|It should serve semi-fluid food items.
 3.|Bot should be portable.
