@@ -14,10 +14,8 @@ Question                     | Answer                  |Objective/Function/Const
 4.Should the machine operate automatically or manually?|It should operate automatically|Objective
 5.Which type of food will the bot serve?|It will serve pickels & chutneys |Function
 6.How will the bot serve the food?|It will sense the bowl or plate|Function
-7.What other features should the bot have?|* It should have an indicator to signal process completion|Function
-                                          |* It must be clean and hygienic|
-                                          |* It should have minimum of two storage compartments|
-
+7.What other features should the bot have?|* It should have an indicator to signal process completion.* It must be clean and hygienic.* It should have minimum of two storage compartments|Function
+                                     
 ## 1.2 Basic survey and requirements
 Observation from surveys           | Requirements
 
