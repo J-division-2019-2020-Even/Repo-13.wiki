@@ -19,15 +19,36 @@ Objectives|Concept 1 |Concept 2 | Concept 3|Concept 4
 Hygienic|-|-|Datum|+
 Portability|+|+|Datum|-
 Automatic|+|+|Datum|-
-User-Friendly|-|++|Datum|-
-Cost|-|++|Datum|-
+User-Friendly|-|++|Datum|+
+Cost|-|++|Datum|+
++Score|+12|+38|0|+22
+-Score|-22|-9|0|-12
+Total|-10|+29|0|10
  
 
 ### Justification
 Concepts|Objectives|Given Score|Justification
 -------------|---------|---------|--------------
-Concept 1|User-friendly|-|It has two dispensing channel which will require regular cleaning|
+Concept 1|Hygienic|-|It has two dispensing channel which will require regular cleaning|
 -|Portability|+|It is easy to carry|
 -|Automatic|-|It depends mostly on user input|
--|User-Friendly|-|It is not complicated to use|
-Concept 2| 
+-|User-Friendly|-|It is complicated to use|
+-|Cost|-|It costs more to build|
+Concept 2|Hygienic|-|It has two dispensing channel which will require regular cleaning|
+-|Portability|+|It is easy to carry|
+-|Automatic|+|It depends mostly on user input|
+-|User-Friendly|++|It is not complicated to use|
+-|Cost|++|It costs less to build|
+Concept 3|Hygienic|Datum|It has two dispensing channel which will require regular cleaning|
+-|Portability|Datum|It is easy to carry|
+-|Automatic|Datum|It depends mostly on user input|
+-|User-Friendly|Datum|It is complicated to use|
+-|Cost|Datum|It costs less to build|
+Concept 4|Hygienic|+|It does not require regular cleaning|
+-|Portability|-|It is hard to carry|
+-|Automatic|-|It depends mostly on user input|
+-|User-Friendly|+|It is not complicated to use|
+-|Cost|-|It costs more to build|
+
+### Selected Design
+
