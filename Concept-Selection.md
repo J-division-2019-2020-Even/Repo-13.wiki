@@ -26,7 +26,8 @@ Cost|-|++|Datum|-
 ### Justification
 Concepts|Objectives|Given Score|Justification
 ---------|---------|---------|--------------
-Concept 1|User-friendly|-|It has two dispensing channel which will require regular cleaning
-|Portability|+|It is easy to carry 
-|Automatic|-|It depends mostly on user input
-|User-Friendly|-|It is not complicated to use
+Concept 1|User-friendly|-|It has two dispensing channel which will require regular cleaning|
+-|Portability|+|It is easy to carry|
+-|Automatic|-|It depends mostly on user input|
+-|User-Friendly|-|It is not complicated to use|
+Concept 2 | 
