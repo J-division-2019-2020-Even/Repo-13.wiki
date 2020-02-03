@@ -18,10 +18,15 @@ Objectives|Concept 1 |Concept 2 | Concept 3|Concept 4
 ---------|--------|--------|----------|-----------|
 Hygienic|-|-|Datum|+
 Portability|+|+|Datum|-
-Automatic|-|+|Datum|-
+Automatic|+|+|Datum|-
 User-Friendly|-|++|Datum|-
 Cost|-|++|Datum|-
  
 
 ### Justification
-Concept|
+Concepts|Objectives|Given Score|Justification
+---------|---------|---------|--------------
+Concept 1|User-friendly|-|It has two dispensing channel which will require regular cleaning
+|Portability|+|It is easy to carry 
+|Automatic|-|It depends mostly on user input
+|User-Friendly|-|It is not complicated to use
