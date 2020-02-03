@@ -50,5 +50,7 @@ Concept 4|Hygienic|+|It does not require regular cleaning|
 -|User-Friendly|+|It is not complicated to use|
 -|Cost|-|It costs more to build|
 
-### Selected Design
+### Selected Design:Concept 2
+
+![](https://github.com/amar1016/team-13/blob/master/New%20Doc%202020-01-31%2003.17.30_1.jpg)
 
