@@ -1,6 +1,21 @@
 ## Concept Selection
 
 
-## Weightage to objective
+### Weightage to objective
 
+Sl.no| Objective | Weightage
+---|-----------|-------------
+1|Hygienic|9
+2|Automatic|7
+3|User-Friendly|6
+4|Portability|5
+
+
+### PUGH Chart
+
+Objectives|Concept 1 |Concept 2 | Concept 3|Concept 4
+---------|--------|--------|----------|-----------|
+Hygienic|-|Datum|-|+
+Portability|+|Datum|+|-
+Automatic|
  
