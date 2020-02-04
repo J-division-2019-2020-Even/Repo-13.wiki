@@ -44,8 +44,9 @@ Sl.No|Constraints
 01| Dimensions 2 ft* 2 ft* 2ft.
 02| Budget is 3000-4000 Rs.
 03| Machine should not weigh more than 2kg.
+04| Machine should work for 3 hours continuously.
 
-### _Problem definition version 1.2_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft * 2ft *2ft dimensions and its budget should not exceed 4000 Rs.Machine should not weigh more than 2kg.
+### _Problem definition version 1.2_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft * 2ft *2ft dimensions and its budget should not exceed 4000 Rs.Machine should not weigh more than 2kg and it should work for 3 hours continuously.
 
 ## 1.5 Establish Function
 _Step1_:Preapare a list of design functions.
@@ -57,5 +58,5 @@ SL.NO|Function
 03|Indication after completion
 04|It should atleast have two storage compartments.
 
-### _Problem definition version 1.3_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft * 2ft * 2ft dimensions,and its budget should not exceed 4000 Rs.The bot should sense the plate to be served . It should serve required quantity of food and signal indication after completion. The bot should atleast have two storage compartments.
+### _Problem definition version 1.3_ : Design a potable automatic catering bot,which is clean and hygienic and is able to serve semi-fluid food items.The bot should be 2ft * 2ft * 2ft dimensions,and its budget should not exceed 4000 Rs.Machine should not weigh more than 2kg and it should work for 3 hours continuously. The bot should sense the plate to be served . It should serve required quantity of food and signal indication after completion. The bot should atleast have two storage compartments.
 
