@@ -57,3 +57,7 @@ SL.NO|Component/Part used|Mechanism of part|Link
 [1] https://www.youtube.com/watch?v=vyLI3OA0-J4
 
 [2] https://www.instructables.com/id/ROBOTIC-ARM-Arduino-Controlled/
+
+[3] https://www.youtube.com/watch?v=cH8hYpCJQzo
+
+[4] https://www.youtube.com/watch?v=oaPLB37kdFw&feature=youtu.be
