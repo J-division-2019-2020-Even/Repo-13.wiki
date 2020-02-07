@@ -52,5 +52,5 @@ Concept 4|Hygienic|+|It does not require regular cleaning|
 
 ### Selected Design:Concept 2
 
-![](https://github.com/amar1016/team-13/blob/master/New%20Doc%202020-01-31%2003.17.30_1.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/New%20Doc%202020-02-07%2015.24.11_1.jpg)
 
