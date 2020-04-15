@@ -2,6 +2,18 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(21).png)
 
+## Systems:-
+
+#System1
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Capture.PNG )
+
+#System2![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(18).png)
+
+#System3
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(20).png)
+
 ### Circuit diagram
 
 Subsystem 1:-
@@ -15,10 +27,6 @@ Subsystem 2:-
 Subsystem 3:-
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/circuitk.jpg)
-
-System:-
-
-![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Capture.PNG )
 
 ### Flowchart:-
 
