@@ -1,6 +1,6 @@
 ### 3D Model
 
-![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/3d%20model.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(21).png)
 
 ### Circuit diagram
 
