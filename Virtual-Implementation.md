@@ -1,0 +1,25 @@
+### 3D Model
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/3d%20model.jpg)
+
+### Circuit diagram
+
+Subsystem 1:-
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/IMG_20200228_135303.jpg)
+
+Subsystem 2:-
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/circuita.jpg)
+
+Subsystem 3:-
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/circuitk.jpg)
+
+System:-
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Capture.PNG )
+
+### Flowchart:-
+
+![]( https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/final%20flowchart.png)
