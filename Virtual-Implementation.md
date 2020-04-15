@@ -24,3 +24,10 @@ System:-
 
 ![]( https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/final%20flowchart.png)
 
+### Battery Sizing & Motor Sizing
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(50).png)
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(53).png)
+
+
