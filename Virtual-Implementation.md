@@ -4,13 +4,15 @@
 
 ## Systems:-
 
-#System1
+System1
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Capture.PNG )
 
-#System2![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(18).png)
+System2
 
-#System3
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(18).png)
+
+System3
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(20).png)
 
