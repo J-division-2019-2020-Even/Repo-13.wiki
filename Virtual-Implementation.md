@@ -34,6 +34,10 @@ Subsystem 3:-
 
 ![]( https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/final%20flowchart.png)
 
+### Bill of Materials
+
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot_2020-04-15-20-18-03-68_a27b88515698e5a58d06d430da63049d.jpg)
+
 ### Battery Sizing & Motor Sizing
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/Screenshot%20(50).png)
