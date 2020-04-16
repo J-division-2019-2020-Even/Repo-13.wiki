@@ -18,7 +18,7 @@ System3
 
 ### Circuit diagram:-
 
-
+![](https://github.com/J-division-2019-2020-Even/Repo-13/blob/master/c.PNG)
 
 Subsystem 1:-
 
