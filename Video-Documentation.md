@@ -1,3 +1,3 @@
 ## Video documentation
 
-https://drive.google.com/folderview?id=1Kd02fRgju30dZTAdJPT1dZqrRqr6av9x
+https://youtu.be/Ht93mR4ujnU
